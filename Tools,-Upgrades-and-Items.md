@@ -19,6 +19,7 @@ How many tiers of tools should there be? like... Do we get a GOLDEN MOP or a CRY
 - Bathroom Upgrades
 - Bar Space Upgrades
 - "Growing" Space
+-- Maybe like a roof top garden?
 - Green Room?
 - Stage
 - Storage for sure
