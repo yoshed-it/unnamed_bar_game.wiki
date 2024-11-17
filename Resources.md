@@ -7,6 +7,8 @@ Resources from Godot Docs - https://docs.godotengine.org/en/stable/community/tut
 
 Indepth YouTube video on tile maps for ref - https://www.youtube.com/watch?v=ZutpG0_CYrQ --> DevWorm
 
+https://www.youtube.com/@Aarimous -- Guy has a lot of good godot tips. Something to checkout on the bus or when chillin. 
+
 
 
 ***
