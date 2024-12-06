@@ -4,6 +4,8 @@
 
 ## IDEAS SECTION
 - Customers should have a chat bubble over them with their orders???
+- How do we deal with trouble makers? - Bouncer?
+- Are there crazy scenarios... like... a fire, or a water main break things like that?
 
 ## General Setup
 1. **UI Overview:**
