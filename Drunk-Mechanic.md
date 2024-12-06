@@ -133,6 +133,3 @@ As the player drinks and the **Intoxication bar** rises, their abilities degrade
   - Have NPCs comment on the player’s drunken behavior (“You’re drunker than me, and I’m the customer!”).  
   - Add funny failure messages for blackouts (e.g., “You woke up with a traffic cone and no idea where you are.”).  
 
----
-
-Does this addition of the **Brownout** stage make the progression feel smoother and more dramatic? Let me know what else you’d like to tweak or expand! 🍹✨
