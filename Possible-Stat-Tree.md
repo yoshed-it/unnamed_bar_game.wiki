@@ -1,7 +1,5 @@
 # POSSIBLE STAT TREE BASIS -- Worked out with ChatGPT for ideas... dont know if I like it, but its a good starting ref. 
 
-# **Stat System for M-Rated Bartending Game**
-
 ## **Core Stats and Their Uses**
 
 ### **1. Stamina** 🏋️‍♂️  
