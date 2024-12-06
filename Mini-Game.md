@@ -112,6 +112,7 @@
 
 ### **Customization**
 - Add flair to drinks for style points.
+    - Think Poses/Emotes in other games. Maybe certain character types or relationships like different emotes?
 - Customize the bar layout and decorations to improve mood and tips.
 
 ---
