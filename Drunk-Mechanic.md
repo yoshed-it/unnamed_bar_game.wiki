@@ -116,7 +116,7 @@ As the player drinks and the **Intoxication bar** rises, their abilities degrade
     - Dialogue options disappear or become nonsensical.  
     - Drunk hiccups interrupt actions.  
 
-- **Sober Recovery Mini-Game:**  
+- **Sober Recovery:**  
   - Drinking water or coffee triggers a small timing or precision game to “sober up” quickly.  
 
 ---
@@ -126,10 +126,118 @@ As the player drinks and the **Intoxication bar** rises, their abilities degrade
   - Drinking relieves Stress but impairs gameplay, forcing players to decide if the relief is worth the chaos.  
   - Blacking out ends the day, but small drinks can be used strategically during tough shifts.  
 
+# Kimpossible/Impossible/Wants for Drinking Mechanic
+
+# **Bodily Function Mechanic**
+
 ---
 
-## **Humor and Satire**  
-- Embrace over-the-top, comedic moments:  
-  - Have NPCs comment on the player’s drunken behavior (“You’re drunker than me, and I’m the customer!”).  
-  - Add funny failure messages for blackouts (e.g., “You woke up with a traffic cone and no idea where you are.”).  
+## **Core Effects of Intoxication**
+As the player drinks and the **Intoxication bar** rises, their body begins to betray them in hilariously embarrassing ways. These effects escalate with the Intoxication level and add both consequences and humor to gameplay.
 
+---
+
+## **When Do These Occur?**
+| Intoxication Level | Effect                 | Trigger Conditions              |
+|--------------------|------------------------|----------------------------------|
+| **Wasted**         | **Puking**             | Drinking too much, sudden movement, or running. |
+| **Brownout**       | **Pissing Themselves** | Standing still too long, a failed mini-game, or prolonged intoxication. |
+| **Blackout**       | **Shitting Themselves**| Intoxication maxes out completely or random chance after Brownout. |
+
+---
+
+## **Detailed Effects**
+
+### **1. Puking (Wasted Intoxication)**
+- **Triggers:**  
+  - Drinking more at Wasted Intoxication.  
+  - Running or sharp movements.  
+  - Random chance during high Stress.  
+- **Consequences:**  
+  - **Stress Spike:** Embarrassment from puking increases Stress.  
+  - **Customer Reaction:** Patrons near the incident are disgusted and may leave or tip less.  
+  - **Mess Creation:** Puke spill appears on the floor, requiring cleanup with the Mop.  
+  - **Slippery Hazard:** NPCs or the player can slip if it’s not cleaned quickly.  
+  - **Temporary Slowdown:** Player moves slower and looks visibly sick for a short period.  
+
+---
+
+### **2. Pissing Themselves (Brownout Intoxication)**
+- **Triggers:**  
+  - Standing still for too long while Brownout.  
+  - Random chance if the player ignores recovery options like water or breaks.  
+  - Failed “Control Yourself” mini-game (e.g., poorly timed button presses).  
+- **Consequences:**  
+  - **Stress Spike:** A wave of humiliation skyrockets Stress.  
+  - **Wet Pants Indicator:**  
+    - The player’s pants become visibly wet, and NPCs notice.  
+    - NPC Comment Example: “Ew, what’s that smell?!”  
+  - **Customer Reactions:**  
+    - Customers in proximity may leave or laugh at the player.  
+  - **Temporary Slowdown:** Movement becomes awkward (e.g., waddling).  
+
+---
+
+### **3. Shitting Themselves (Blackout Intoxication)**
+- **Triggers:**  
+  - Intoxication maxes out completely.  
+  - Happens randomly after prolonged Brownout.  
+- **Consequences:**  
+  - **Immediate Day End:** The incident is too embarrassing to recover from.  
+  - **Stress Maxed:** Player storms off, ending their shift.  
+  - **NPC Reactions:**  
+    - Coworkers and customers make brutally funny comments:  
+      - “What the hell happened to YOU?!”  
+      - “That’s it—I’m out of here!”  
+  - **Future Reputation Penalty:**  
+    - NPCs gossip about the incident in future dialogue, adding replay humor.  
+  - **Funny Day End Message:**  
+    - Example: “You woke up with ruined pants and no dignity. Better luck tomorrow!”  
+
+---
+
+## **Integration with Intoxication Effects**
+| Intoxication Level | Key Bindings       | Mouse Movement       | Orders               | Screen Effects       | Movement              | Bodily Functions              |
+|--------------------|--------------------|----------------------|----------------------|----------------------|-----------------------|--------------------------------|
+| **Sober**          | Normal            | Normal               | Fully readable       | Clear                | Normal                | None                           |
+| **Tipsy**          | Slight delay      | Minor drag           | Slightly blurry      | Mild sway            | Slight sway           | None                           |
+| **Drunk**          | Keys swap         | Noticeable drag      | Scrambled letters    | Vignette, ghosting   | Occasional stumble    | None                           |
+| **Wasted**         | Rapid key swaps   | Erratic movement     | Gibberish/symbols    | Heavy blur, shaking  | Random shifts         | **Puking** (random chance)     |
+| **Brownout**       | Keys lock         | Unresponsive         | Orders disappear     | Nearly full darkness | Freezing or wobbling  | **Pissing Themselves**         |
+| **Blackout**       | Unresponsive      | Frozen               | Invisible            | Full darkness        | Frozen                | **Shitting Themselves**        |
+
+---
+
+## **Mini-Games for Control**
+To add interactivity, these effects could trigger small **“control yourself” mini-games** that let players try to avoid the worst consequences.
+
+### **1. Avoid Puking (Wasted):**  
+- **Mechanic:** Rapidly mash a button to “hold it in.”  
+- **Outcome:**  
+  - **Success:** Avoid puking but gain Stress.  
+  - **Failure:** Projectile vomit!  
+
+### **2. Avoid Pissing (Brownout):**  
+- **Mechanic:** Match a sequence of buttons under a time limit.  
+- **Outcome:**  
+  - **Success:** Delay the inevitable.  
+  - **Failure:** Wet pants!  
+
+### **3. Avoid Shitting (Blackout):**  
+- **Mechanic:** Extremely hard timing mini-game (like hitting an exact frame in a rhythm game).  
+- **Outcome:**  
+  - **Success:** Avoid disaster, but only once.  
+  - **Failure:** Game over with a funny ending screen.  
+
+---
+
+## **Player Balance**
+- **Risk-Reward Dynamic:**  
+  - Drinking relieves Stress, tempting the player to keep drinking during chaotic shifts.  
+  - These escalating bodily function penalties discourage overuse, creating strategic tension.  
+
+- **Humor and Replay Value:**  
+  - NPC gossip and exaggerated reactions add replayability and charm.  
+  - Example: NPCs might whisper about “that one time” you blacked out in future conversations.  
+
+---
