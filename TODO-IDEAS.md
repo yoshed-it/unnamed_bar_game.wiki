@@ -12,3 +12,15 @@ Figure out the bar backing aspect.
 - Toilet/Sink Plunging
 
 - Guests Getting Pukey
+
+- Phone/Computer
+
+- Ordering System
+
+- Decorating
+
+- Recipes
+
+- Clocking In and Out + Pay
+
+- Whats the point of making money? I guess just decorating and shit.
