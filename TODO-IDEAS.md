@@ -26,3 +26,5 @@ Figure out the bar backing aspect.
 - Whats the point of making money? I guess just decorating and shit.
 
 - Stardew Valley Like Community Center missions and achievements
+
+- Hobbies, like fishing, gambling, growing weed, stuff like that.
