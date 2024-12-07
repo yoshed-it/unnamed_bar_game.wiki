@@ -16,6 +16,7 @@ As the player drinks and the **Intoxication bar** rises, their abilities degrade
 5. **Blackout:**  
    - The screen goes completely dark, ending the day.
 
+- SHOLD HAVE LITTLE ACHIEVEMENTS FOR COMPLEATING TASKS WHILE DRUNK -- THINK COMMUNITY CENTER IN STARDEW
 ---
 
 ## **Gameplay Effects**
