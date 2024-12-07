@@ -24,3 +24,5 @@ Figure out the bar backing aspect.
 - Clocking In and Out + Pay
 
 - Whats the point of making money? I guess just decorating and shit.
+
+- Stardew Valley Like Community Center missions and achievements
