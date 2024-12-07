@@ -28,3 +28,5 @@ Figure out the bar backing aspect.
 - Stardew Valley Like Community Center missions and achievements
 
 - Hobbies, like fishing, gambling, growing weed, stuff like that.
+
+- A dungeon, for ingredients and stuff... maybe the sewer, or a portal to hell that you have to get to via a death metal jukebox?
