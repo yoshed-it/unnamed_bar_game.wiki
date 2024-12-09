@@ -19,6 +19,7 @@ Dino De Jesus
 | Un-named          | Jessica (Isaac Partner)          |
 | Un-named          | Matty Nichols          |
 | Leif          | Eriksen    |
+| Payton          | Payton    |
 
 
 
@@ -133,4 +134,7 @@ Danny and Dino have known each other for years, their relationship a mix of **fr
 
 # **Erikson: Character Description**
 -Tool Upgrade Guy at 'Spade Hardware'
+
+# **Payton: Character Description**
+-Slutty regular, based on Payton, works at the deli/quick-e-mart'
 
