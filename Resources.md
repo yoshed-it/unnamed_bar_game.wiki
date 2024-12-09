@@ -19,3 +19,5 @@ https://www.youtube.com/@Aarimous -- Guy has a lot of good godot tips. Something
 Asperite Beginner Tutorial - https://www.youtube.com/watch?v=tFsETEP01k8
 
 GuttyKreum (current artwork) - https://guttykreum.itch.io
+
+Tall Walls and Colorful - Ideal look for the game - https://anokolisa.itch.io/simulator-world-build
