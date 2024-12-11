@@ -30,3 +30,5 @@ Figure out the bar backing aspect.
 - Hobbies, like fishing, gambling, growing weed, stuff like that.
 
 - A dungeon, for ingredients and stuff... maybe the sewer, or a portal to hell that you have to get to via a death metal jukebox?
+
+- An abandoned strip mall that the player can explore and scavenge from.. maybe it has a shop you can buy from that sells "repurposed" goods 
