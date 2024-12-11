@@ -78,4 +78,5 @@
 3. Intoxication Bar hits **75% (Wasted State)**:  
    - Player experiences erratic movement and blurry vision.
 
+## This is just a general idea... having two drinks during a shift without eating or drinking something to lower the effects of into is unrealistic for a bartender me thinks. Will need to work on the math and figure out the dirty details ##
 ---
