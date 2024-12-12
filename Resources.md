@@ -9,7 +9,7 @@ Indepth YouTube video on tile maps for ref - https://www.youtube.com/watch?v=Zut
 
 https://www.youtube.com/@Aarimous -- Guy has a lot of good godot tips. Something to checkout on the bus or when chillin. 
 
-
+How to make a Stardew Valley Clone - Good for roadmap - https://fungies.io/how-to-make-a-stardew-valley-clone-in-godot/
 
 ***
 
